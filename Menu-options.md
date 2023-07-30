@@ -1,6 +1,6 @@
 When first time using you are greeted by a big amount of options, this page will attempt to explain some of them.
 
-## Menu
+# Menu
 
 * *Unit*: Displays the current unit
 * *No deathfade*: This will disable the fading out while lara dies, it will also stop the game from reloading on death.
@@ -38,7 +38,7 @@ Push screen is used to show a screen like a pause menu screen or other screens s
 
 Birth instance will spawn an instance as your current position with the given name. The load outfit option can be used to switch to the outfit with the given name.
 
-## Instance viewer
+# Instance viewer
 
 The instance viewer is a list of all instances ingame, by clicking on an instance you can view information about the instance and interact with it
 
@@ -56,6 +56,6 @@ The msg, data and post button are used to post a messages to the instance, curre
 * *Attach camera*: Attach the camera to this instance instead of the player.
 * *Model 0, 1, [...]*: Displays information about all the models of this object.
 
-## Event debug
+# Event debug
 
 The event debug viewer lists all variables the current level uses, these variables are read by the level events. Below you can see a variable using the 'Set' button.
